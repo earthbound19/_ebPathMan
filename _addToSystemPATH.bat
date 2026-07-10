@@ -19,6 +19,8 @@
 
 
 :: CODE
+:: TO DO
+:: - fix that this breaks adding paths with spaces, if possible.
 ECHO OFF
 :: Wipe log for new run:
 type NUL > setPathsLog.txt
